@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escola Fex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">🔔 ESCOLA FEX</div>
+            <h1>Olá, Carlos Eduardo!</h1>
+            <p class="greeting">Tenha um ótimo dia de estudos!</p>
+        </header>
+
+        <nav class="menu-botoes">
+            <button class="active" onclick="mostrarInformacoes('Notas', this)">NOTA</button>
+            <button onclick="mostrarInformacoes('Frequencia', this)">FREQ.</button>
+            <button onclick="mostrarInformacoes('Agenda', this)">AGENDA</button>
+            <button onclick="mostrarInformacoes('Avisos', this)">AVISO</button>
+            <button onclick="mostrarInformacoes('FAQ', this)">FAQ</button>
+            <button onclick="mostrarInformacoes('Perfil', this)">PERFIL</button>
+        </nav>
+
+        <section class="cronograma-secao">
+            <div class="secao-header">
+                <h2 id="titulo-secao">Aulas de Hoje</h2>
+                <a href="#" class="link-agenda" onclick="document.querySelector('.menu-botoes button:nth-child(3)').click(); return false;">ver agenda completa</a>
+            </div>
+            
+            <div id="lista-cronograma" class="lista-cronograma">
+                <div class="aula-card">
+                    <div class="aula-info">
+                        <span class="icon-aula">✏️</span>
+                        <div><h3>Matemática</h3><p>📍 Sala 05 • Prof. Renato</p></div>
+                    </div>
+                    <div class="horario">08:00</div>
+                </div>
+                <div class="aula-card">
+                    <div class="aula-info">
+                        <span class="icon-aula">📚</span>
+                        <div><h3>Português</h3><p>📍 Sala 05 • Profa. Maria</p></div>
+                    </div>
+                    <div class="horario">09:15</div>
+                </div>
+                <div class="aula-card">
+                    <div class="aula-info">
+                        <span class="icon-aula">🧪</span>
+                        <div><h3>Física</h3><p>📍 Laboratório B • Prof. Marcos</p></div>
+                    </div>
+                    <div class="horario">10:30</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="notas-section">
+            <h2 id="titulo-tabela">Quadro de Notas</h2>
+            <div class="tabela-container">
+                <table>
+                    <thead id="tabela-cabecalho">
+                        <tr>
+                            <th>Português</th>
+                            <th>Matemática</th>
+                            <th>Ciências</th>
+                            <th>História</th>
+                            <th>Inglês</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-linhas">
+                        <tr>
+                            <td>9,0</td>
+                            <td>8,5</td>
+                            <td>8,0</td>
+                            <td>9,2</td>
+                            <td>7,8</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
